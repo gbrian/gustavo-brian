@@ -119,6 +119,12 @@ the EU. Country flags are self-hosted 80px PNGs under `assets/img/flags/`
 The hero also carries an **Open to relocate** badge that links to the
 International section (Spanish: **Abierto a reubicarme**).
 
+The same mobility is repeated inside **Profile at a glance**: a career-footprint
+line lists the nine countries and an **Open to relocate** control links to the
+International section. In the country-flags block, a globe tile asks
+**Where I’ll go next?** and answers **Anywhere in the EU.** (Spanish:
+**¿Dónde iré después? / Cualquier país de la UE.**).
+
 ## From the archive
 
 The dark **From the archive** section sits after More work and before the Retro

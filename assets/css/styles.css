@@ -984,6 +984,56 @@ h3 em {
   text-transform: uppercase;
 }
 
+.profile-mobility {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.6rem 1.2rem;
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--cream-line);
+}
+
+.profile-mobility-label {
+  margin: 0;
+  color: rgba(247, 241, 231, 0.5);
+  font-family: var(--font-mono);
+  font-size: 0.56rem;
+  letter-spacing: 0.1em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.profile-country-line {
+  margin: 0;
+  color: rgba(247, 241, 231, 0.8);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.01em;
+  line-height: 1.65;
+}
+
+.profile-mobility .relocation-badge {
+  background: var(--paper-bright);
+  border-color: var(--paper-bright);
+  color: var(--ink);
+}
+
+.profile-mobility .relocation-badge .arrow {
+  color: var(--magenta-ink);
+}
+
+.profile-mobility .relocation-badge:hover {
+  background: var(--magenta-ink);
+  border-color: var(--magenta-ink);
+  color: var(--cream);
+}
+
+.profile-mobility .relocation-badge:hover .arrow {
+  color: var(--cream);
+}
+
 /* --------------------------------------------------------------------------
    International
    -------------------------------------------------------------------------- */
@@ -1099,6 +1149,54 @@ h3 em {
   object-fit: cover;
   border-radius: 0.18rem;
   box-shadow: 0 0 0 1px rgba(247, 241, 231, 0.2);
+}
+
+.country-next {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0 0 1rem;
+  padding: 0.65rem 0.8rem;
+  border: 1px dashed rgba(247, 241, 231, 0.24);
+  border-radius: 0.75rem;
+  background: rgba(247, 241, 231, 0.03);
+}
+
+.country-next-globe {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  flex: 0 0 auto;
+  border: 1px solid rgba(155, 231, 181, 0.2);
+  border-radius: 50%;
+  background: rgba(155, 231, 181, 0.08);
+}
+
+.country-next-globe img {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.country-next p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.55rem;
+  margin: 0;
+  color: var(--cream);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  line-height: 1.45;
+}
+
+.country-next strong {
+  color: #9be7b5;
+  font-weight: 600;
+}
+
+.country-next p span {
+  color: rgba(247, 241, 231, 0.58);
 }
 
 .international-note {
@@ -3719,6 +3817,16 @@ h3 em {
 
   .international-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .profile-mobility {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 0.55rem;
+  }
+
+  .profile-mobility .relocation-badge {
+    justify-self: start;
   }
 
 }
