@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">iAra Smart Home Platform architecture</title>
+  <desc id="desc">iAraKNXServer and iAraBeckhoffServer connect to iAraBus. iAraBus connects to iAraCloudServices and to clients and frontends. iAraCommon is the shared foundation.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#f7f1e7" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#9be7b5"/>
+    </marker>
+    <filter id="soft" x="-20%" y="-30%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="800" fill="#0b1714"/>
+  <rect width="1280" height="800" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <text x="70" y="78" fill="#f7f1e7" font-family="Georgia, 'Times New Roman', serif" font-size="54" letter-spacing="-1.5">iAra</text>
+  <text x="204" y="64" fill="#9be7b5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" letter-spacing="2.2">SMART HOME PLATFORM</text>
+  <text x="204" y="86" fill="#8ca99b" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" letter-spacing="1.1">SYSTEM MAP / RETRO 01</text>
+  <text x="1210" y="68" text-anchor="end" fill="#8ca99b" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" letter-spacing="1.2">5 MODULES / 1 EVENT BUS</text>
+  <line x1="70" y1="110" x2="1210" y2="110" stroke="#f7f1e7" stroke-opacity="0.16"/>
+
+  <!-- Connectors -->
+  <g fill="none" stroke="#9be7b5" stroke-width="2.2" stroke-opacity="0.8" marker-start="url(#arrow)" marker-end="url(#arrow)">
+    <path d="M265 322 V 378"/>
+    <path d="M1015 322 V 378"/>
+    <path d="M285 512 V 572"/>
+    <path d="M995 512 V 572"/>
+  </g>
+
+  <!-- Field protocol modules -->
+  <g filter="url(#soft)">
+    <rect x="70" y="137" width="390" height="185" rx="18" fill="#11251f" stroke="#3a5f50" stroke-width="1.6"/>
+    <rect x="820" y="137" width="390" height="185" rx="18" fill="#11251f" stroke="#3a5f50" stroke-width="1.6"/>
+  </g>
+  <text x="96" y="173" fill="#f4c469" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" letter-spacing="1.6">01 / FIELD PROTOCOL</text>
+  <text x="96" y="214" fill="#f7f1e7" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="25" font-weight="700">iAraKNXServer</text>
+  <text x="96" y="247" fill="#9bd7b2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14">KNX / Calimero 2.0</text>
+  <text x="96" y="281" fill="#a9bdb2" font-family="Manrope, Arial, sans-serif" font-size="14">Group addresses · state datapoints</text>
+  <text x="96" y="302" fill="#a9bdb2" font-family="Manrope, Arial, sans-serif" font-size="14">Lighting &amp; actuator commands</text>
+
+  <text x="846" y="173" fill="#f4c469" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" letter-spacing="1.6">02 / FIELD PROTOCOL</text>
+  <text x="846" y="214" fill="#f7f1e7" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="25" font-weight="700">iAraBeckhoffServer</text>
+  <text x="846" y="247" fill="#9bd7b2" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14">BECKHOFF PLC</text>
+  <text x="846" y="281" fill="#a9bdb2" font-family="Manrope, Arial, sans-serif" font-size="14">Industrial-grade sensors</text>
+  <text x="846" y="302" fill="#a9bdb2" font-family="Manrope, Arial, sans-serif" font-size="14">Automation logic · PLC bridge</text>
+
+  <!-- Event bus -->
+  <g filter="url(#soft)">
+    <rect x="150" y="384" width="980" height="128" rx="22" fill="#123326" stroke="#9be7b5" stroke-width="2.4"/>
+  </g>
+  <text x="180" y="424" fill="#9be7b5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" letter-spacing="1.8">03 / REAL-TIME EVENT BUS</text>
+  <text x="180" y="469" fill="#f7f1e7" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="32" font-weight="700">iAraBus</text>
+  <text x="180" y="494" fill="#b9d7c5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14">Netty-Socket.IO · instant asynchronous messaging</text>
+  <text x="1110" y="466" text-anchor="end" fill="#9be7b5" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" letter-spacing="1">servers ↔ clients ↔ frontends</text>
+  <!-- Cloud and clients -->
+  <g filter="url(#soft)">
+    <rect x="70" y="572" width="430" height="146" rx="18" fill="#11251f" stroke="#3a5f50" stroke-width="1.6"/>
+    <rect x="760" y="572" width="450" height="146" rx="18" fill="#11251f" stroke="#3a5f50" stroke-width="1.6" stroke-dasharray="7 7"/>
+  </g>
+  <text x="96" y="607" fill="#ff9aca" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" letter-spacing="1.6">04 / CLOUD &amp; WEB</text>
+  <text x="96" y="648" fill="#f7f1e7" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="24" font-weight="700">iAraCloudServices</text>
+  <text x="96" y="681" fill="#a9bdb2" font-family="Manrope, Arial, sans-serif" font-size="14">Liferay portlets · remote control</text>
+  <text x="96" y="702" fill="#a9bdb2" font-family="Manrope, Arial, sans-serif" font-size="14">Monitoring &amp; web administration</text>
+
+  <text x="786" y="607" fill="#ff9aca" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" letter-spacing="1.6">EXTERNAL</text>
+  <text x="786" y="648" fill="#f7f1e7" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="24" font-weight="700">Clients &amp; frontends</text>
+  <text x="786" y="681" fill="#a9bdb2" font-family="Manrope, Arial, sans-serif" font-size="14">Web portals · Socket.IO clients</text>
+  <text x="786" y="702" fill="#a9bdb2" font-family="Manrope, Arial, sans-serif" font-size="14">Same event model, same state</text>
+
+  <!-- Shared foundation -->
+  <rect x="70" y="748" width="1140" height="40" rx="12" fill="#0f211b" stroke="#2c4c40" stroke-width="1.4"/>
+  <text x="96" y="774" fill="#f7f1e7" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700">iAraCommon</text>
+  <text x="226" y="774" fill="#8ca99b" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13">shared datapoints · JSON / XML helpers · utilities</text>
+  <text x="1184" y="774" text-anchor="end" fill="#f4c469" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" letter-spacing="1.1">FOUNDATION LAYER</text>
+</svg>
