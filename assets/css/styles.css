@@ -937,6 +937,10 @@ h3 em {
   background: var(--paper);
 }
 
+.work + .focus {
+  padding-top: 0;
+}
+
 .project-card {
   position: relative;
   display: grid;
@@ -1291,6 +1295,14 @@ h3 em {
 /* --------------------------------------------------------------------------
    Latest projects
    -------------------------------------------------------------------------- */
+
+.work-tail {
+  background: var(--paper);
+}
+
+.work-tail .latest-projects {
+  margin-top: 0;
+}
 
 .latest-projects {
   margin-top: clamp(4.75rem, 8vw, 7.5rem);

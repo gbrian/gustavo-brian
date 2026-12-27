@@ -67,9 +67,24 @@ the site header, toolbar and footer, and lays the CV out for A4 with clean page
 breaks. Both CVs currently print as four A4 pages. Open the browser print dialog
 and choose “Save as PDF” to create a PDF.
 
+## Home page order
+
+The homepages are ordered for a recruiter’s first pass:
+
+1. **Hero** — positioning and the strongest proof of role.
+2. **Profile at a glance** — experience, location, languages and the CV.
+3. **Featured work** — codx-junior and the codx-junior 1.0 architecture.
+4. **Skills & focus** — the quick keyword scan.
+5. **Technology wall** — breadth behind the keywords.
+6. **Approach** — how I build and where the human stays in the loop.
+7. **More work** — latest projects, selected screens and earlier work.
+8. **From the archive** — older projects, 2015–2018.
+9. **Retro projects** — the iAra home-automation platform.
+10. **Connect** — contact and open roles.
+
 ## From the archive
 
-The dark **From the archive** section sits after Work and before the Retro
+The dark **From the archive** section sits after More work and before the Retro
 projects section. It brings together four older projects:
 
 - **LucyGrid** (2015) — office workstations turned into a .NET grid-computing
@@ -94,8 +109,8 @@ live SlideShare deck instead.
 
 ## Retro projects
 
-The light **Retro projects** section sits between the archive and the
-technology wall. The first entry is the **iAra Smart Home Platform**: a Java/KNX
+The light **Retro projects** section sits after the archive and before Connect.
+The first entry is the **iAra Smart Home Platform**: a Java/KNX
 home-automation system with five modules — `iAraKNXServer`,
 `iAraBeckhoffServer`, `iAraBus`, `iAraCloudServices` and `iAraCommon`.
 
@@ -105,10 +120,17 @@ technology stack: Java, Apache Maven, Ant, KNX/Calimero 2.0, Beckhoff PLC,
 Netty-Socket.IO, Socket.IO, Liferay Portlet SDK, Java Portlet API, custom XML
 datapoint mappings and JSON (`org.json`, FastJson, Boon).
 
+## More work
+
+The `#more-work` section holds the old Work tail: **Latest projects**,
+**Selected screens** and **Earlier work**. It sits after Approach and before
+From the archive, so the featured codx-junior work and the keyword sections stay
+above the fold in the first recruiter pass.
+
 ## Technology wall
 
-The home pages include a five-row **technology marquee** after the Retro
-projects section and before Skills:
+The home pages include a five-row **technology marquee** after Skills and
+before Approach:
 
 - **Code** — languages, frameworks and API work.
 - **Tooling** — UI libraries, docs, editors, test and automation tooling.
