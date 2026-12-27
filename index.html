@@ -190,13 +190,26 @@
             <dd>based · open to EU relocation</dd>
           </div>
         </dl>
-        <div class="profile-mobility" data-reveal>
-          <p class="profile-mobility-label">Career footprint</p>
-          <p class="profile-country-line">Spain · France · Denmark · Sweden · Mexico · Cuba · Germany · Poland · Italy</p>
-          <a class="relocation-badge relocation-badge--profile" href="#international">
-            <span class="relocation-dot" aria-hidden="true"></span>
-            Open to relocate
-            <span class="arrow" aria-hidden="true">↓</span>
+        <div class="profile-international" data-reveal>
+          <div class="profile-footprint">
+            <p class="profile-mobility-label">Career footprint</p>
+            <ul class="country-list profile-country-list" aria-label="Countries where I’ve grown my career">
+                <li><img src="/assets/img/flags/es.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>Spain</span></li>
+                <li><img src="/assets/img/flags/fr.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>France</span></li>
+                <li><img src="/assets/img/flags/dk.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>Denmark</span></li>
+                <li><img src="/assets/img/flags/se.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>Sweden</span></li>
+                <li><img src="/assets/img/flags/mx.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>Mexico</span></li>
+                <li><img src="/assets/img/flags/cu.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>Cuba</span></li>
+                <li><img src="/assets/img/flags/de.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>Germany</span></li>
+                <li><img src="/assets/img/flags/pl.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>Poland</span></li>
+                <li><img src="/assets/img/flags/it.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>Italy</span></li>
+            </ul>
+          </div>
+          <a class="relocation-offer" href="#international">
+            <span class="relocation-offer-kicker">Open to</span>
+            <strong>Relocation</strong>
+            <span class="relocation-offer-meta">Anywhere in the EU · hybrid + travel</span>
+            <span class="relocation-offer-arrow" aria-hidden="true">↘</span>
           </a>
         </div>
 
@@ -1131,25 +1144,62 @@
           </p>
         </header>
         <div class="international-grid">
-          <div class="international-footprint" data-reveal>
+        <div class="globe-stage" data-reveal>
+          <div class="globe-stage-head">
             <p class="international-label">Career footprint</p>
-            <ul class="country-list" aria-label="Countries where I’ve grown my career">
-              <li><img src="/assets/img/flags/es.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>Spain</span></li>
-              <li><img src="/assets/img/flags/fr.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>France</span></li>
-              <li><img src="/assets/img/flags/dk.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>Denmark</span></li>
-              <li><img src="/assets/img/flags/se.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>Sweden</span></li>
-              <li><img src="/assets/img/flags/mx.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>Mexico</span></li>
-              <li><img src="/assets/img/flags/cu.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>Cuba</span></li>
-              <li><img src="/assets/img/flags/de.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>Germany</span></li>
-              <li><img src="/assets/img/flags/pl.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>Poland</span></li>
-              <li><img src="/assets/img/flags/it.png" width="40" height="27" alt="" loading="lazy" decoding="async"><span>Italy</span></li>
-            </ul>
-            <div class="country-next">
-              <span class="country-next-globe" aria-hidden="true"><img src="/assets/img/globe.svg" width="32" height="32" alt="" loading="lazy" decoding="async"></span>
-              <p><strong>Where I’ll go next?</strong> <span>Anywhere in the EU.</span></p>
-            </div>
             <p class="international-note">The nine are where I’ve been, not a shortlist — I’m open to any country in the EU.</p>
           </div>
+          <div class="globe-board">
+            <svg class="globe-lines" viewBox="0 0 720 720" aria-hidden="true">
+              <line x1="360" y1="170" x2="360" y2="240"/>
+              <line x1="472" y1="206" x2="502" y2="240"/>
+              <line x1="541" y1="301" x2="590" y2="301"/>
+              <line x1="541" y1="419" x2="590" y2="419"/>
+              <line x1="472" y1="514" x2="502" y2="480"/>
+              <line x1="248" y1="514" x2="218" y2="480"/>
+              <line x1="179" y1="419" x2="130" y2="419"/>
+              <line x1="179" y1="301" x2="130" y2="301"/>
+              <line x1="248" y1="206" x2="218" y2="240"/>
+              <line x1="360" y1="550" x2="360" y2="600"/>
+            </svg>
+            <div class="globe" aria-hidden="true">
+              <div class="globe-map"></div>
+            </div>
+            <ul class="globe-pins" aria-label="Countries where I’ve grown my career">
+              <li class="globe-pin" style="--gx: 50%; --gy: 12.5%;">
+                <span class="globe-chip"><img src="/assets/img/flags/es.png" width="32" height="21" alt="" loading="lazy" decoding="async"><span>Spain</span></span>
+              </li>
+              <li class="globe-pin" style="--gx: 72.0833%; --gy: 19.7222%;">
+                <span class="globe-chip"><img src="/assets/img/flags/fr.png" width="32" height="21" alt="" loading="lazy" decoding="async"><span>France</span></span>
+              </li>
+              <li class="globe-pin" style="--gx: 85.6944%; --gy: 38.4722%;">
+                <span class="globe-chip"><img src="/assets/img/flags/dk.png" width="32" height="21" alt="" loading="lazy" decoding="async"><span>Denmark</span></span>
+              </li>
+              <li class="globe-pin" style="--gx: 85.6944%; --gy: 61.5278%;">
+                <span class="globe-chip"><img src="/assets/img/flags/se.png" width="32" height="21" alt="" loading="lazy" decoding="async"><span>Sweden</span></span>
+              </li>
+              <li class="globe-pin" style="--gx: 72.0833%; --gy: 80.2778%;">
+                <span class="globe-chip"><img src="/assets/img/flags/mx.png" width="32" height="21" alt="" loading="lazy" decoding="async"><span>Mexico</span></span>
+              </li>
+              <li class="globe-pin" style="--gx: 27.9167%; --gy: 80.2778%;">
+                <span class="globe-chip"><img src="/assets/img/flags/cu.png" width="32" height="21" alt="" loading="lazy" decoding="async"><span>Cuba</span></span>
+              </li>
+              <li class="globe-pin" style="--gx: 14.3056%; --gy: 61.5278%;">
+                <span class="globe-chip"><img src="/assets/img/flags/de.png" width="32" height="21" alt="" loading="lazy" decoding="async"><span>Germany</span></span>
+              </li>
+              <li class="globe-pin" style="--gx: 14.3056%; --gy: 38.4722%;">
+                <span class="globe-chip"><img src="/assets/img/flags/pl.png" width="32" height="21" alt="" loading="lazy" decoding="async"><span>Poland</span></span>
+              </li>
+              <li class="globe-pin" style="--gx: 27.9167%; --gy: 19.7222%;">
+                <span class="globe-chip"><img src="/assets/img/flags/it.png" width="32" height="21" alt="" loading="lazy" decoding="async"><span>Italy</span></span>
+              </li>
+            </ul>
+            <div class="globe-next">
+              <span class="globe-next-icon" aria-hidden="true"><img src="/assets/img/globe.svg" width="32" height="32" alt="" loading="lazy" decoding="async"></span>
+              <p><strong>Where I’ll go next?</strong> <span>Anywhere in the EU.</span></p>
+            </div>
+          </div>
+        </div>
           <div class="international-prefs">
             <article class="international-card" data-reveal>
               <p class="international-label">Hybrid &amp; travel</p>

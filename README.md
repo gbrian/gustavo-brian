@@ -110,19 +110,20 @@ The homepages are ordered for a recruiter’s first pass:
 ## International
 
 The dark **International** section sits after the technology wall and before
-Featured work. It lists the nine countries where Gustavo has grown his career —
-Spain, France, Denmark, Sweden, Mexico, Cuba, Germany, Poland and Italy — and
-states that he is open to hybrid roles with travel and to relocation anywhere in
-the EU. Country flags are self-hosted 80px PNGs under `assets/img/flags/`
-(sourced from flagcdn.com).
+Featured work. It uses a slow-rotating globe with pinned country tags for the
+nine countries where Gustavo has grown his career — Spain, France, Denmark,
+Sweden, Mexico, Cuba, Germany, Poland and Italy — and states that he is open to
+hybrid roles with travel and to relocation anywhere in the EU. The globe map is
+a recoloured CC0 `Simple world map.svg` by Tom-b from Wikimedia Commons; the
+country flags are self-hosted 80px PNGs under `assets/img/flags/` (sourced from
+flagcdn.com). The globe animation pauses for `prefers-reduced-motion`.
 
-The hero also carries an **Open to relocate** badge that links to the
-International section (Spanish: **Abierto a reubicarme**).
+The hero carries an **Open to relocate** badge that links to the International
+section (Spanish: **Abierto a reubicarme**).
 
-The same mobility is repeated inside **Profile at a glance**: a career-footprint
-line lists the nine countries and an **Open to relocate** control links to the
-International section. In the country-flags block, a globe tile asks
-**Where I’ll go next?** and answers **Anywhere in the EU.** (Spanish:
+**Profile at a glance** repeats the mobility with a flag/name grid and a large
+**Open to → Relocation** offer card (Spanish: **Abierto a → Reubicarme**). The
+globe also carries a **Where I’ll go next? / Anywhere in the EU.** pin (Spanish:
 **¿Dónde iré después? / Cualquier país de la UE.**).
 
 ## From the archive
