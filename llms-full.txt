@@ -11,7 +11,8 @@ Last updated: 27 December 2026 (2026-12-27)
 - **Name:** Gustavo Brian
 - **Role:** Software engineer, founder and hands-on tech lead
 - **Location:** Greater Palma de Mallorca, Spain
-- **Languages:** English (professional), Spanish (native), Catalan (native)
+- **Spoken languages:** English (professional), Spanish (native), Catalan (native)
+- **Programming languages:** C++, C#, VB.NET, Java, JavaScript, TypeScript, Python, Go, SQL, Bash, HTML/CSS
 - **Current role:** Founder, codx-junior (March 2022 – present)
 - **Open to:** AI Engineer, Full Stack Engineer, Information Technology Manager, Chief Technology Officer
 - **Website:** [Main site](https://gustavo-brian.codx-junior.ai/)
@@ -69,7 +70,7 @@ The product is self-hosted, works with OpenAI-compatible models and keeps code, 
 ## Skills
 
 - **AI and LLM engineering:** LLM agents, RAG, hybrid human/AI teams, self-hosted and local LLMs, OpenAI-compatible models, human-in-the-loop review, visible token and cost usage.
-- **Languages:** Python, TypeScript, JavaScript, Java, C#, VB.NET, SQL.
+- **Programming languages:** C++, C#, VB.NET, Java, JavaScript, TypeScript, Python, Go, SQL, Bash, HTML/CSS.
 - **Frameworks and platforms:** FastAPI, Vue, Angular, React, Node.js, Spring, .NET, Docker, Linux, AWS, Grafana, Apache Superset, Dataiku, Snowflake, Kafka, RabbitMQ, Liferay, DeepSeek Harness.
 - **Data and automation:** DataOps, MLOps, ETL, A/B testing, data pipelines, and industrial/building automation with KNX, PLC, LonWorks, Beckhoff TwinCAT, Schneider and ABB.
 - **Architecture and leadership:** Solution architecture, enterprise architecture, technical leadership, project management, training, IT consulting, Agile/Scrum and UML.
@@ -126,7 +127,7 @@ The product is self-hosted, works with OpenAI-compatible models and keeps code, 
 - Basic TAC Schneider course; Issued Sep 2007
 - PLC’s ABB AC500 Advanced; Issued Oct 2007
 
-## Languages
+## Spoken languages
 
 - English — professional
 - Spanish — native

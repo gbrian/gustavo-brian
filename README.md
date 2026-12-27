@@ -95,10 +95,10 @@ When profile facts change, update `llm/index.html`, `llms.txt` and
 The homepages are ordered for a recruiter’s first pass:
 
 1. **Hero** — positioning and the strongest proof of role.
-2. **Profile at a glance** — experience, location, languages and the CV.
-3. **Featured work** — codx-junior and the codx-junior 1.0 architecture.
-4. **Skills & focus** — the quick keyword scan.
-5. **Technology wall** — breadth behind the keywords.
+2. **Profile at a glance** — experience, location, spoken languages, programming languages and the CV.
+3. **Technology wall** — coding breadth immediately after the profile.
+4. **Featured work** — codx-junior and the codx-junior 1.0 architecture.
+5. **Skills & focus** — the quick keyword scan.
 6. **Approach** — how I build and where the human stays in the loop.
 7. **More work** — latest projects, selected screens and earlier work.
 8. **From the archive** — older projects, 2015–2018.
@@ -152,8 +152,8 @@ above the fold in the first recruiter pass.
 
 ## Technology wall
 
-The home pages include a five-row **technology marquee** after Skills and
-before Approach:
+The home pages include a five-row **technology marquee** directly after
+Profile at a glance and before Work:
 
 - **Code** — languages, frameworks and API work.
 - **Tooling** — UI libraries, docs, editors, test and automation tooling.
@@ -162,7 +162,7 @@ before Approach:
   concepts.
 - **Automate & lead** — industrial automation, protocols and delivery practices.
 
-The 102 items were gathered from the supplied CV and LinkedIn profile, the
+The 103 items were gathered from the supplied CV and LinkedIn profile, the
 current site copy, the codx-junior 1.0 architecture, the archive PDFs and
 current project manifests/READMEs. The logos live in `assets/img/logos/`; most
 come from the Iconify SVG Logos, TheSVG and Tabler collections, with official
@@ -246,9 +246,10 @@ workspace and review screens appear in the Selected screens gallery.
 - The hero portrait (`assets/img/gustavo-codx-junior.jpg`) is a 3:4 crop of the
   image supplied by Gustavo, composed to focus on the two figures. The original
   is preserved at `source/gustavo-codx-junior-original.jpg`.
-- The CV content was supplied by Gustavo from his LinkedIn profile; the language
-  proficiencies (English professional, Spanish and Catalan native) were added
-  from his own description. The CV footer records the 27 December 2026 update.
+- The CV content was supplied by Gustavo from his LinkedIn profile; the spoken
+  language proficiencies (English professional, Spanish and Catalan native) and
+  additional programming-language tags were added from his own profile and the
+  site’s project evidence. The CV footer records the 27 December 2026 update.
 - Featured and secondary projects: codx-junior, Travel-aipi, Thymeleaf Basic
   Preview, Grafana Simple SQL Datasource and Grafana EChart Panel. Their
   descriptions and start years come from their public repositories.
