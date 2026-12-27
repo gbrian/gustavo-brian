@@ -116,6 +116,9 @@ states that he is open to hybrid roles with travel and to relocation anywhere in
 the EU. Country flags are self-hosted 80px PNGs under `assets/img/flags/`
 (sourced from flagcdn.com).
 
+The hero also carries an **Open to relocate** badge that links to the
+International section (Spanish: **Abierto a reubicarme**).
+
 ## From the archive
 
 The dark **From the archive** section sits after More work and before the Retro

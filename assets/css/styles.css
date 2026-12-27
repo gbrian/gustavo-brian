@@ -597,6 +597,61 @@ h3 em {
   padding-top: 1.25rem;
 }
 
+.hero-intro-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem 0.85rem;
+  margin-bottom: 1.3rem;
+}
+
+.hero-intro-top .eyebrow {
+  margin-bottom: 0;
+}
+
+.relocation-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.68rem;
+  border: 1px solid var(--plum);
+  border-radius: 999px;
+  background: var(--plum);
+  color: var(--cream);
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease;
+}
+
+.relocation-badge:hover {
+  transform: translateY(-1px);
+  border-color: var(--magenta-ink);
+  background: var(--magenta-ink);
+  color: var(--cream);
+}
+
+.relocation-dot {
+  width: 0.42rem;
+  height: 0.42rem;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: #7be3a2;
+  box-shadow: 0 0 0 0.22rem rgba(123, 227, 162, 0.14);
+}
+
+.relocation-badge .arrow {
+  color: #9be7b5;
+  font-size: 0.65rem;
+}
+
+.relocation-badge:hover .arrow {
+  color: var(--cream);
+}
+
 .hero-details {
   grid-area: details;
   padding-bottom: 1.25rem;
