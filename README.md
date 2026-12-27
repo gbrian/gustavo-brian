@@ -29,6 +29,7 @@ his AI alter ego. It also includes a print-ready full CV.
 ├── assets/img/logos/           # self-hosted technology logos (SVG)
 ├── assets/img/archive/         # images for the archive projects (WebP)
 ├── assets/img/retro/           # retro-project diagrams (SVG)
+├── assets/img/flags/           # self-hosted country flags (PNG)
 ├── assets/docs/                # downloadable archive PDFs
 ├── llm/index.html              # clean, no-JavaScript LLM-readable profile
 ├── llms.txt                    # llmstxt.org index for AI agents
@@ -97,13 +98,23 @@ The homepages are ordered for a recruiter’s first pass:
 1. **Hero** — positioning and the strongest proof of role.
 2. **Profile at a glance** — experience, location, spoken languages, programming languages and the CV.
 3. **Technology wall** — coding breadth immediately after the profile.
-4. **Featured work** — codx-junior and the codx-junior 1.0 architecture.
-5. **Skills & focus** — the quick keyword scan.
-6. **Approach** — how I build and where the human stays in the loop.
-7. **More work** — latest projects, selected screens and earlier work.
-8. **From the archive** — older projects, 2015–2018.
-9. **Retro projects** — the iAra home-automation platform.
-10. **Connect** — contact and open roles.
+4. **International** — nine countries, hybrid travel and EU relocation.
+5. **Featured work** — codx-junior and the codx-junior 1.0 architecture.
+6. **Skills & focus** — the quick keyword scan.
+7. **Approach** — how I build and where the human stays in the loop.
+8. **More work** — latest projects, selected screens and earlier work.
+9. **From the archive** — older projects, 2015–2018.
+10. **Retro projects** — the iAra home-automation platform.
+11. **Connect** — contact and open roles.
+
+## International
+
+The dark **International** section sits after the technology wall and before
+Featured work. It lists the nine countries where Gustavo has grown his career —
+Spain, France, Denmark, Sweden, Mexico, Cuba, Germany, Poland and Italy — and
+states that he is open to hybrid roles with travel and to relocation anywhere in
+the EU. Country flags are self-hosted 80px PNGs under `assets/img/flags/`
+(sourced from flagcdn.com).
 
 ## From the archive
 
@@ -153,7 +164,7 @@ above the fold in the first recruiter pass.
 ## Technology wall
 
 The home pages include a five-row **technology marquee** directly after
-Profile at a glance and before Work:
+Profile at a glance and before International:
 
 - **Code** — languages, frameworks and API work.
 - **Tooling** — UI libraries, docs, editors, test and automation tooling.

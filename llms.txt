@@ -1,6 +1,6 @@
 # Gustavo Brian
 
-> Software engineer, founder and hands-on tech lead with 25+ years of experience. Creator of codx-junior. Open to AI Engineer, Full Stack Engineer, IT Manager and CTO roles. Based in Mallorca, working globally.
+> Software engineer, founder and hands-on tech lead with 25+ years of experience. Creator of codx-junior. Open to AI Engineer, Full Stack Engineer, IT Manager and CTO roles. Based in Mallorca, open to hybrid work with travel and relocation anywhere in the EU.
 
 Canonical LLM profile: https://gustavo-brian.codx-junior.ai/llm/
 Full plain-text profile: https://gustavo-brian.codx-junior.ai/llms-full.txt
@@ -24,6 +24,7 @@ Last updated: 2026-12-27
 - [More work](https://gustavo-brian.codx-junior.ai/#more-work): latest projects, selected screens and earlier work.
 - [From the archive](https://gustavo-brian.codx-junior.ai/#archive): 2015–2018 projects and original PDFs.
 - [Retro projects](https://gustavo-brian.codx-junior.ai/#retro): iAra Smart Home Platform.
+- [International](https://gustavo-brian.codx-junior.ai/#international): nine countries, hybrid travel and EU relocation.
 - [Connect](https://gustavo-brian.codx-junior.ai/#connect): contact, availability and open roles.
 
 ## Languages

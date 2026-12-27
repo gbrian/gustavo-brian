@@ -15,6 +15,8 @@ Last updated: 27 December 2026 (2026-12-27)
 - **Programming languages:** C++, C#, VB.NET, Java, JavaScript, TypeScript, Python, Go, SQL, Bash, HTML/CSS
 - **Current role:** Founder, codx-junior (March 2022 – present)
 - **Open to:** AI Engineer, Full Stack Engineer, Information Technology Manager, Chief Technology Officer
+- **Mobility:** Open to hybrid roles with travel and relocation anywhere in the EU
+- **Career countries:** Spain, France, Denmark, Sweden, Mexico, Cuba, Germany, Poland, Italy
 - **Website:** [Main site](https://gustavo-brian.codx-junior.ai/)
 - **Website:** [Spanish site](https://gustavo-brian.codx-junior.ai/es/)
 - **CV:** [English CV](https://gustavo-brian.codx-junior.ai/cv/)
@@ -33,7 +35,13 @@ Gustavo Brian is a software engineer, founder and hands-on tech lead with 25+ ye
 
 He is the creator of codx-junior, an open-source AI development workspace for teams. Before and alongside codx-junior, he has worked in travel tech, payments, data platforms, cloud architecture, DataOps and industrial/building automation.
 
-He is open to AI Engineer, Full Stack Engineer, IT Manager and CTO roles. He is based in Mallorca and works globally.
+He is open to AI Engineer, Full Stack Engineer, IT Manager and CTO roles. He is based in Mallorca, works globally and is open to hybrid roles with travel and relocation anywhere in the EU.
+
+## International mobility
+
+Career countries: Spain, France, Denmark, Sweden, Mexico, Cuba, Germany, Poland and Italy.
+
+Open to hybrid roles with travel. Open to relocation anywhere in the EU; the nine countries are where he has been, not a shortlist.
 
 ## Current work: codx-junior
 
