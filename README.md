@@ -21,6 +21,7 @@ his AI alter ego. It also includes a print-ready full CV.
 ├── cv/index.html               # English CV
 ├── es/cv/index.html            # Spanish CV
 ├── assets/css/styles.css       # all styles
+├── assets/css/llm.css          # styles for the LLM-friendly profile
 ├── assets/js/main.js           # header, mobile menu, reveal, CV print, marquee control
 ├── assets/fonts/               # self-hosted woff2 files
 ├── assets/img/                 # portrait, mark, social previews
@@ -29,6 +30,9 @@ his AI alter ego. It also includes a print-ready full CV.
 ├── assets/img/archive/         # images for the archive projects (WebP)
 ├── assets/img/retro/           # retro-project diagrams (SVG)
 ├── assets/docs/                # downloadable archive PDFs
+├── llm/index.html              # clean, no-JavaScript LLM-readable profile
+├── llms.txt                    # llmstxt.org index for AI agents
+├── llms-full.txt               # full plain-text/Markdown profile
 ├── favicon.svg
 ├── robots.txt
 ├── sitemap.xml
@@ -66,6 +70,25 @@ The button opens the browser print dialog; `@media print` in `styles.css` hides
 the site header, toolbar and footer, and lays the CV out for A4 with clean page
 breaks. Both CVs currently print as four A4 pages. Open the browser print dialog
 and choose “Save as PDF” to create a PDF.
+
+## LLM-friendly profile
+
+The site publishes a text-first version for language models and AI agents:
+
+- **`/llm/`** — clean, semantic HTML with the profile, experience, skills,
+  projects, education, certifications and contact facts. No JavaScript and no
+  images; the only script tag is JSON-LD metadata.
+- **`/llms.txt`** — a short `llmstxt.org`-style index with instructions for AI
+  agents and links to the full profile and the visual site.
+- **`/llms-full.txt`** — the complete profile in plain Markdown.
+
+`robots.txt` points crawlers and agents at the canonical index with explicit
+comments. Every page links to `/llms.txt` and `/llms-full.txt` with
+`rel="alternate"`, and the footer exposes `/llm/` as “LLM version”. The profile
+page carries `Person`/`ProfilePage` JSON-LD and is listed in `sitemap.xml`.
+
+When profile facts change, update `llm/index.html`, `llms.txt` and
+`llms-full.txt` together.
 
 ## Home page order
 

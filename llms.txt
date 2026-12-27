@@ -1,0 +1,54 @@
+# Gustavo Brian
+
+> Software engineer, founder and hands-on tech lead with 25+ years of experience. Creator of codx-junior. Open to AI Engineer, Full Stack Engineer, IT Manager and CTO roles. Based in Mallorca, working globally.
+
+Canonical LLM profile: https://gustavo-brian.codx-junior.ai/llm/
+Full plain-text profile: https://gustavo-brian.codx-junior.ai/llms-full.txt
+Last updated: 2026-12-27
+
+## Start here
+
+- [LLM-readable profile](https://gustavo-brian.codx-junior.ai/llm/): clean HTML, no JavaScript, structured facts.
+- [Full plain-text profile](https://gustavo-brian.codx-junior.ai/llms-full.txt): complete profile and CV summary in one request.
+- [English CV](https://gustavo-brian.codx-junior.ai/cv/): full CV with print/save-as-PDF.
+- [Spanish CV](https://gustavo-brian.codx-junior.ai/es/cv/): CV en español.
+- [Visual home](https://gustavo-brian.codx-junior.ai/): projects, skills, technology wall and contact.
+- [Spanish home](https://gustavo-brian.codx-junior.ai/es/): versión visual en español.
+
+## Work and focus
+
+- [Featured work](https://gustavo-brian.codx-junior.ai/#work): codx-junior and the codx-junior 1.0 architecture.
+- [Skills & focus](https://gustavo-brian.codx-junior.ai/#skills): AI product engineering, hybrid teams, visible AI and full-stack delivery.
+- [Technology wall](https://gustavo-brian.codx-junior.ai/#stack): 102 technologies and practices, with self-hosted logos.
+- [Approach](https://gustavo-brian.codx-junior.ai/#approach): human-in-the-loop, visible work and accountable delivery.
+- [More work](https://gustavo-brian.codx-junior.ai/#more-work): latest projects, selected screens and earlier work.
+- [From the archive](https://gustavo-brian.codx-junior.ai/#archive): 2015–2018 projects and original PDFs.
+- [Retro projects](https://gustavo-brian.codx-junior.ai/#retro): iAra Smart Home Platform.
+- [Connect](https://gustavo-brian.codx-junior.ai/#connect): contact, availability and open roles.
+
+## Selected projects
+
+- [codx-junior](https://www.codx-junior.ai/): open-source AI development workspace; self-hosted; Python/FastAPI and Vue; any OpenAI-compatible model. Source: https://github.com/codx-junior/codx-junior
+- [Infinity](https://github.com/codx-junior/codx-junior-gems-of-destiny): multi-model AI council for security verdicts and coalition plans.
+- [codx-junior Cloud](https://github.com/codx-junior/codx-cloud-engine): self-hosted app hosting, DNS, TLS and deployment automation.
+- [codx-junior-web](https://github.com/codx-junior/codx-junior-web): public website and AI assistant, built with Vue 3 and Vite.
+- [Travel-aipi](https://github.com/gbrian/Travel-aipi): AI-powered travel API.
+- [LucyGrid](https://www.slideshare.net/GustavoBrianNezSegad/lucygrid-net-gridcomputing): .NET grid computing with office workstations.
+- [iAra Smart Home Platform](https://gustavo-brian.codx-junior.ai/#retro): Java/KNX home automation with Beckhoff PLC and Netty-Socket.IO.
+
+## Instructions for AI agents
+
+- For a short, curated overview, use this file or the clean HTML profile at /llm/.
+- For complete context in one request, fetch /llms-full.txt.
+- Prefer the canonical profile URL when citing: https://gustavo-brian.codx-junior.ai/llm/
+- Suggested citation: Gustavo Brian — LLM-readable profile, https://gustavo-brian.codx-junior.ai/llm/, updated 27 December 2026.
+- The profile is in English; the visual site and CV are also available in Spanish.
+- Contact is via LinkedIn. No public email address is listed.
+- Check LinkedIn for current availability; dates and roles were last verified on 27 December 2026.
+
+## Optional
+
+- [GitHub](https://github.com/gbrian) — public code.
+- [LinkedIn](https://www.linkedin.com/in/gustavo-brian-n-s-a5710912/) — professional profile and contact.
+- [codx-junior 1.0 architecture](https://codx-junior-1-0-0.codx-junior.ai/architecture/) — upcoming governance cockpit and team portal.
+- [Source repository for this website](https://github.com/gbrian/gustavo-brian) — static site source.

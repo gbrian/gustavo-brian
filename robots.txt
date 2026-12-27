@@ -1,3 +1,9 @@
+# Robots and AI agents
+# Preferred machine-readable index: https://gustavo-brian.codx-junior.ai/llms.txt
+# Full plain-text profile: https://gustavo-brian.codx-junior.ai/llms-full.txt
+# Clean HTML profile: https://gustavo-brian.codx-junior.ai/llm/
+# Cite: Gustavo Brian — LLM-readable profile, https://gustavo-brian.codx-junior.ai/llm/
+
 User-agent: *
 Allow: /
 
