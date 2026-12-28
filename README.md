@@ -116,20 +116,24 @@ The homepages are ordered for a recruiter’s first pass:
 1. **Hero** — positioning and the strongest proof of role.
 2. **Profile at a glance** — experience, location, languages, career footprint, relocation offer and the CV.
 3. **Technology wall** — coding breadth immediately after the profile.
-4. **International** — nine countries, hybrid travel and EU relocation.
-5. **Featured work** — codx-junior and the codx-junior 1.0 architecture.
-6. **Skills & focus** — the quick keyword scan.
-7. **Approach** — how I build and where the human stays in the loop.
-8. **More work** — latest projects, selected screens and earlier work.
-9. **From the archive** — older projects, 2015–2018.
-10. **Retro projects** — the iAra home-automation platform.
-11. **Connect** — contact and open roles.
+4. **Connect** — contact, sharing and the visit counter, placed early so visitors do not have to scroll to the bottom for it.
+5. **International** — nine countries, hybrid travel and EU relocation.
+6. **Featured work** — codx-junior and the codx-junior 1.0 architecture.
+7. **Skills & focus** — the quick keyword scan.
+8. **Approach** — how I build and where the human stays in the loop.
+9. **More work** — latest projects, selected screens and earlier work.
+10. **From the archive** — older projects, 2015–2018.
+11. **Retro projects** — the iAra home-automation platform.
+
+The numbered eyebrows follow that order: 01 — Connect, 02 — Featured work,
+03 — Skills & focus and 04 — How I build.
 
 ## Section stickers
 
-Six Ghibli-style illustrations of Gustavo act as stickers near the top-right of
-the sections they match. On desktop they sit in the section's top padding;
-below 960px they become a small right-aligned illustration above the heading.
+Six Ghibli-style illustrations of Gustavo act as stickers near the sections
+they match. On desktop most sit in the section's top-right padding; the
+International sticker sits in the header gap between the heading and lede.
+Below 960px they become a small right-aligned illustration above the heading.
 
 - **Profile at a glance** — waving hello with a coffee
   (`assets/img/stickers/hello.webp`).
@@ -148,7 +152,7 @@ in each language, lazy-load, and stop bobbing under `prefers-reduced-motion`.
 
 ## Social sharing
 
-The **Connect** section on both homepages has a **Share this profile** row with
+The early **Connect** section on both homepages has a **Share this profile** row with
 LinkedIn, X, WhatsApp, Telegram, Email and Copy link actions. Each network link
 points at the page's own language (`/` or `/es/`). The mobile **Share…** button
 appears only when `navigator.share` is available. Copy link uses the Clipboard
@@ -158,22 +162,24 @@ JavaScript, so they never look interactive when scripts are off.
 
 ## International
 
-The softly tinted **International** section sits after the technology wall and before
-Featured work. It uses a slow-rotating globe with pinned country tags for the
-nine countries where Gustavo has grown his career — Spain, France, Denmark,
-Sweden, Mexico, Cuba, Germany, Poland and Italy — and states that he is open to
-hybrid roles with travel and to relocation anywhere in the EU. The globe map is
-a recoloured CC0 `Simple world map.svg` by Tom-b from Wikimedia Commons; the
-country flags are self-hosted 80px PNGs under `assets/img/flags/` (sourced from
-flagcdn.com). The globe animation pauses for `prefers-reduced-motion`.
+The softly tinted **International** section sits after Connect and before
+Featured work. It uses a compact two-block layout: a smaller slow-rotating
+globe card with pinned country tags for the nine countries where Gustavo has
+grown his career — Spain, France, Denmark, Sweden, Mexico, Cuba, Germany,
+Poland and Italy — beside the hybrid-travel and relocation cards. The
+**Where I’ll go next? / Anywhere in the EU.** pill sits below the globe. The
+globe map is a recoloured CC0 `Simple world map.svg` by Tom-b from Wikimedia
+Commons; the country flags are self-hosted 80px PNGs under
+`assets/img/flags/` (sourced from flagcdn.com). The globe animation pauses for
+`prefers-reduced-motion`.
 
 The hero carries an **Open to relocate** badge that links to the International
 section (Spanish: **Abierto a reubicarme**).
 
 **Profile at a glance** repeats the mobility with a flag/name grid and a large
 **Open to → Relocation** offer card (Spanish: **Abierto a → Reubicarme**). The
-globe also carries a **Where I’ll go next? / Anywhere in the EU.** pin (Spanish:
-**¿Dónde iré después? / Cualquier país de la UE.**).
+globe card also shows a **Where I’ll go next? / Anywhere in the EU.** pill
+(Spanish: **¿Dónde iré después? / Cualquier país de la UE.**).
 
 ## From the archive
 
@@ -202,7 +208,7 @@ live SlideShare deck instead.
 
 ## Retro projects
 
-The light **Retro projects** section sits after the archive and before Connect.
+The light **Retro projects** section closes the page after the archive.
 The first entry is the **iAra Smart Home Platform**: a Java/KNX
 home-automation system with five modules — `iAraKNXServer`,
 `iAraBeckhoffServer`, `iAraBus`, `iAraCloudServices` and `iAraCommon`.
@@ -268,7 +274,7 @@ the server. Keep the private key safe; it is not part of this repository.
 
 ## Visit counter
 
-The footers of the home pages and both CVs show a retro six-digit **Visits**
+The **Connect** section of both home pages shows a retro six-digit **Visits**
 counter. It is self-hosted and stores no IP addresses or personal data:
 
 - `ops/visit-counter/visits.py` is a standard-library Python HTTP service bound
