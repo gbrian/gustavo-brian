@@ -285,7 +285,7 @@ workspace and review screens appear in the Selected screens gallery.
 - The CV content was supplied by Gustavo from his LinkedIn profile; the spoken
   language proficiencies (English professional, Spanish and Catalan native) and
   additional programming-language tags were added from his own profile and the
-  site’s project evidence. The CV footer records the 27 December 2026 update.
+  site’s project evidence. The CV footer records the 27 December 2026 LinkedIn source and the 28 December 2026 wording update. The About section avoids a single-specialism framing and highlights adaptability, curiosity, performance, creativity and research-and-development (R&D) fit.
 - Featured and secondary projects: codx-junior, Travel-aipi, Thymeleaf Basic
   Preview, Grafana Simple SQL Datasource and Grafana EChart Panel. Their
   descriptions and start years come from their public repositories.

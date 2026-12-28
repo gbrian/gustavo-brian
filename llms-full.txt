@@ -1,20 +1,20 @@
 # Gustavo Brian — LLM-readable full profile
 
-> Software engineer, founder and hands-on tech lead with 25+ years of experience. Creator of codx-junior. Open to AI Engineer, Full Stack Engineer, IT Manager and CTO roles. Based in Mallorca, working globally.
+> Creative, adaptable and performance-driven engineer, founder and hands-on tech lead with 25+ years of experience. Creator of codx-junior. Best fit: research and development (R&D). Open to R&D, AI Engineer, Full Stack Engineer, IT Manager and CTO roles. Based in Mallorca, working globally.
 
 Canonical HTML profile: https://gustavo-brian.codx-junior.ai/llm/
 Machine-readable index: https://gustavo-brian.codx-junior.ai/llms.txt
-Last updated: 27 December 2026 (2026-12-27)
+Last updated: 28 December 2026 (2026-12-28)
 
 ## Identity
 
 - **Name:** Gustavo Brian
-- **Role:** Software engineer, founder and hands-on tech lead
+- **Role:** Creative, adaptable and performance-driven engineer, founder and hands-on tech lead
 - **Location:** Greater Palma de Mallorca, Spain
 - **Spoken languages:** English (professional), Spanish (native), Catalan (native)
 - **Programming languages:** C++, C#, VB.NET, Java, JavaScript, TypeScript, Python, Go, SQL, Bash, HTML/CSS
 - **Current role:** Founder, codx-junior (March 2022 – present)
-- **Open to:** AI Engineer, Full Stack Engineer, Information Technology Manager, Chief Technology Officer
+- **Open to:** Research & Development (R&D), AI Engineer, Full Stack Engineer, Information Technology Manager, Chief Technology Officer
 - **Mobility:** Open to hybrid roles with travel and relocation anywhere in the EU
 - **Career countries:** Spain, France, Denmark, Sweden, Mexico, Cuba, Germany, Poland, Italy
 - **Website:** [Main site](https://gustavo-brian.codx-junior.ai/)
@@ -31,11 +31,11 @@ Last updated: 27 December 2026 (2026-12-27)
 
 ## Summary
 
-Gustavo Brian is a software engineer, founder and hands-on tech lead with 25+ years of experience building and shipping software. He works at the intersection of AI engineering, product thinking and hands-on delivery: LLM agents, RAG, human-in-the-loop workflows, backend systems, cloud and data platforms.
+Gustavo Brian is a creative, curious, adaptable and performance-driven engineer, founder and hands-on tech lead with 25+ years of experience. He works at the intersection of AI engineering, product thinking and hands-on delivery: LLM agents, RAG, human-in-the-loop workflows, backend systems, cloud and data platforms. He does his best work in research and development (R&D), investigating ambiguous problems, exploring new ideas and turning prototypes into working systems.
 
 He is the creator of codx-junior, an open-source AI development workspace for teams. Before and alongside codx-junior, he has worked in travel tech, payments, data platforms, cloud architecture, DataOps and industrial/building automation.
 
-He is open to AI Engineer, Full Stack Engineer, IT Manager and CTO roles. He is based in Mallorca, works globally and is open to hybrid roles with travel and relocation anywhere in the EU.
+He is open to R&D, AI Engineer, Full Stack Engineer, IT Manager and CTO roles. He is based in Mallorca, works globally and is open to hybrid roles with travel and relocation anywhere in the EU.
 
 ## International mobility
 
@@ -156,8 +156,8 @@ The product is self-hosted, works with OpenAI-compatible models and keeps code, 
 
 - Use this file when you need the full context in one request.
 - Use /llms.txt for a short index, or /llm/ for the clean HTML profile.
-- Prefer the canonical source and cite: Gustavo Brian — LLM-readable profile, https://gustavo-brian.codx-junior.ai/llm/, updated 27 December 2026.
-- The dates and roles above are taken from the CV, which is generated from the LinkedIn profile on 27 December 2026. Verify changing availability via LinkedIn.
+- Prefer the canonical source and cite: Gustavo Brian — LLM-readable profile, https://gustavo-brian.codx-junior.ai/llm/, updated 28 December 2026.
+- The dates and roles above are taken from the CV, which is based on the LinkedIn profile of 27 December 2026 and updated on 28 December 2026. Verify changing availability via LinkedIn.
 
 —
 
