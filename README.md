@@ -2,7 +2,7 @@
 
 A small, dependency-free static profile site for **Gustavo Brian**, creator of
 [codx-junior](https://www.codx-junior.ai/). It promotes his profile, projects and
-skills in English and Spanish, with his 25+ years in software and codx-junior as
+skills in English and Spanish, with his 25+ years in tech and codx-junior as
 his AI alter ego. It also includes a print-ready full CV.
 
 ## Stack
@@ -124,7 +124,7 @@ The homepages are ordered for a recruiter’s first pass:
 
 ## International
 
-The dark **International** section sits after the technology wall and before
+The softly tinted **International** section sits after the technology wall and before
 Featured work. It uses a slow-rotating globe with pinned country tags for the
 nine countries where Gustavo has grown his career — Spain, France, Denmark,
 Sweden, Mexico, Cuba, Germany, Poland and Italy — and states that he is open to
@@ -143,7 +143,7 @@ globe also carries a **Where I’ll go next? / Anywhere in the EU.** pin (Spanis
 
 ## From the archive
 
-The dark **From the archive** section sits after More work and before the Retro
+The softly tinted **From the archive** section sits after More work and before the Retro
 projects section. It brings together four older projects:
 
 - **LucyGrid** (2015) — office workstations turned into a .NET grid-computing
@@ -278,7 +278,7 @@ workspace and review screens appear in the Selected screens gallery.
 
 - Profile, project and contact facts are taken from Gustavo Brian's public
   GitHub profile, the codx-junior repository and public posts, plus his own
-  description of his 25+ years in software and codx-junior as his AI alter ego.
+  description of his 25+ years in tech and codx-junior as his AI alter ego.
 - The hero portrait (`assets/img/gustavo-codx-junior.jpg`) is a 3:4 crop of the
   image supplied by Gustavo, composed to focus on the two figures. The original
   is preserved at `source/gustavo-codx-junior-original.jpg`.
