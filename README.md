@@ -30,6 +30,7 @@ his AI alter ego. It also includes a print-ready full CV.
 ├── assets/img/archive/         # images for the archive projects (WebP)
 ├── assets/img/retro/           # retro-project diagrams (SVG)
 ├── assets/img/flags/           # self-hosted country flags (PNG)
+├── assets/img/stickers/        # Ghibli-style Gustavo stickers (transparent WebP)
 ├── assets/docs/                # downloadable archive PDFs
 ├── llm/index.html              # clean, no-JavaScript LLM-readable profile
 ├── llms.txt                    # llmstxt.org index for AI agents
@@ -38,7 +39,7 @@ his AI alter ego. It also includes a print-ready full CV.
 ├── robots.txt
 ├── sitemap.xml
 ├── preview/                    # QA screenshots (not deployed)
-└── source/                     # original supplied portrait (not deployed)
+└── source/                     # original supplied portrait and sticker sheet (not deployed)
 ```
 
 ## Local preview
@@ -121,6 +122,27 @@ The homepages are ordered for a recruiter’s first pass:
 9. **From the archive** — older projects, 2015–2018.
 10. **Retro projects** — the iAra home-automation platform.
 11. **Connect** — contact and open roles.
+
+## Section stickers
+
+Six Ghibli-style illustrations of Gustavo act as stickers near the top-right of
+the sections they match. On desktop they sit in the section's top padding;
+below 960px they become a small right-aligned illustration above the heading.
+
+- **Profile at a glance** — waving hello with a coffee
+  (`assets/img/stickers/hello.webp`).
+- **Technology wall** — the backpack full of laptops, blueprints and gears
+  (`backpack.webp`), matching “What’s in my backpack”.
+- **Featured work** — coding on a laptop next to the codx-junior robot
+  (`build.webp`).
+- **International** — suitcase and compass (`journey.webp`).
+- **Retro projects** — drawing a system blueprint (`blueprints.webp`).
+- **Connect** — paper plane and envelope (`connect.webp`).
+
+The supplied sheet (`source/stickers/stickers-sheet.jpg`) had its magenta
+background removed with a soft chroma-key edge, then was cut into six
+transparent 560px-wide WebPs. Stickers are decorative, use descriptive alt text
+in each language, lazy-load, and stop bobbing under `prefers-reduced-motion`.
 
 ## International
 
@@ -222,9 +244,10 @@ To publish changes, stream the site files to the server's document root (rsync
 is not installed on the node):
 
 ```bash
-tar -czf - --exclude=./README.md --exclude=./preview --exclude=./source . | ssh -p 27229 \
+tar -czf - --exclude=./README.md --exclude=./preview --exclude=./source \
+  --exclude=./applications --exclude=./.git --exclude=./.gitignore . | ssh -i ~/.ssh/cjc-website_ed25519 -p 27229 \
   root@gustavo-brian.codx-junior.ai \
-  'rm -rf /var/www/html/* && tar -xzf - -C /var/www/html/ && chown -R root:root /var/www/html && find /var/www/html -type d -exec chmod 755 {} + && find /var/www/html -type f -exec chmod 644 {} +'
+  'find /var/www/html -mindepth 1 -maxdepth 1 -exec rm -rf -- {} + && tar -xzf - -C /var/www/html/ && chown -R root:root /var/www/html && find /var/www/html -type d -exec chmod 755 {} + && find /var/www/html -type f -exec chmod 644 {} +'
 ```
 
 SSH access is through the platform edge using the `cj.io/ssh-port` assigned to
@@ -282,6 +305,8 @@ workspace and review screens appear in the Selected screens gallery.
 - The hero portrait (`assets/img/gustavo-codx-junior.jpg`) is a 3:4 crop of the
   image supplied by Gustavo, composed to focus on the two figures. The original
   is preserved at `source/gustavo-codx-junior-original.jpg`.
+- The section stickers are cut from the Ghibli-style sheet supplied by Gustavo;
+  the untouched sheet is preserved at `source/stickers/stickers-sheet.jpg`.
 - The CV content was supplied by Gustavo from his LinkedIn profile; the spoken
   language proficiencies (English professional, Spanish and Catalan native) and
   additional programming-language tags were added from his own profile and the

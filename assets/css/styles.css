@@ -555,6 +555,89 @@ h3 em {
 }
 
 /* --------------------------------------------------------------------------
+   Section stickers
+   -------------------------------------------------------------------------- */
+
+.has-sticker {
+  position: relative;
+}
+
+.section-sticker {
+  position: absolute;
+  z-index: 2;
+  top: clamp(0.55rem, 1.2vw, 1rem);
+  right: max(1rem, calc((100% - 1200px) / 2 + 0.75rem));
+  width: clamp(100px, 9.2vw, 140px);
+  margin: 0;
+  pointer-events: none;
+  transform: rotate(var(--sticker-rotate, -4deg));
+  transform-origin: 50% 70%;
+  filter: drop-shadow(0 12px 18px rgba(29, 22, 34, 0.16));
+}
+
+.section-sticker img {
+  display: block;
+  width: 100%;
+  height: auto;
+  animation: sticker-bob 7s ease-in-out infinite alternate;
+  animation-delay: var(--sticker-delay, 0s);
+}
+
+.sticker--hello {
+  --sticker-rotate: -6deg;
+  --sticker-delay: 0s;
+}
+
+.sticker--backpack {
+  --sticker-rotate: 4deg;
+  --sticker-delay: -2.2s;
+}
+
+.sticker--blueprints {
+  --sticker-rotate: -4deg;
+  --sticker-delay: -3.6s;
+}
+
+.sticker--build {
+  --sticker-rotate: 3deg;
+  --sticker-delay: -1.1s;
+}
+
+.sticker--journey {
+  --sticker-rotate: -5deg;
+  --sticker-delay: -4.8s;
+}
+
+.sticker--connect {
+  --sticker-rotate: 5deg;
+  --sticker-delay: -2.9s;
+}
+
+@keyframes sticker-bob {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-6px);
+  }
+}
+
+@media (min-width: 961px) {
+  .profile-band.has-sticker {
+    padding-top: clamp(9rem, 12vw, 11rem);
+  }
+}
+
+@media (max-width: 960px) {
+  .section-sticker {
+    position: static;
+    width: 92px;
+    margin: 0 1.25rem 0 auto;
+    transform: rotate(var(--sticker-rotate, -4deg));
+  }
+}
+
+/* --------------------------------------------------------------------------
    Hero
    -------------------------------------------------------------------------- */
 
