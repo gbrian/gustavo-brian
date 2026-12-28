@@ -4,36 +4,105 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gustavo Brian — LLM-readable profile</title>
-  <meta name="description" content="Text-first, no-JavaScript profile of Gustavo Brian: software engineer, founder of codx-junior, 25+ years in AI engineering and full-stack delivery. Built for LLM and AI-agent ingestion.">
+  <meta name="description" content="Text-first, no-JavaScript profile of Gustavo Brian: founder of codx-junior, 25+ years in AI engineering. Built for LLM and AI-agent ingestion.">
   <meta name="author" content="Gustavo Brian">
-  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#f6f1e8">
+  <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://gustavo-brian.codx-junior.ai/llm/">
   <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM-friendly site index">
   <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLM-friendly full profile">
   <link rel="describedby" href="/llms.txt">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Gustavo Brian">
+  <meta property="og:title" content="Gustavo Brian — LLM-readable profile">
+  <meta property="og:description" content="Text-first, no-JavaScript profile of Gustavo Brian: software engineer and founder of codx-junior, 25+ years in AI engineering.">
+  <meta property="og:url" content="https://gustavo-brian.codx-junior.ai/llm/">
+  <meta property="og:image" content="https://gustavo-brian.codx-junior.ai/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Gustavo Brian — LLM-readable profile">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gustavo Brian — LLM-readable profile">
+  <meta name="twitter:description" content="Text-first profile of Gustavo Brian: software engineer, founder of codx-junior, 25+ years in AI engineering.">
+  <meta name="twitter:image" content="https://gustavo-brian.codx-junior.ai/assets/img/og-image.png">
+  <meta name="twitter:image:alt" content="Gustavo Brian — LLM-readable profile">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/css/llm.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  "mainEntity": {
-    "@type": "Person",
-    "name": "Gustavo Brian",
-    "url": "https://gustavo-brian.codx-junior.ai/llm/",
-    "image": "https://gustavo-brian.codx-junior.ai/assets/img/gustavo-codx-junior.jpg",
-    "jobTitle": "Software engineer, founder and hands-on tech lead",
-    "description": "Software engineer with 25+ years of experience, creator of codx-junior, open to AI Engineer, Full Stack Engineer, IT Manager and CTO roles, hybrid work with travel and EU relocation.",
-    "knowsAbout": ["AI engineering", "LLM agents", "Retrieval-augmented generation", "Human-in-the-loop AI", "Full-stack development", "Python", "FastAPI", "Vue", "DataOps", "MLOps", "cloud architecture", "industrial automation"],
-    "knowsLanguage": ["English", "Spanish", "Catalan"],
-    "address": {"@type": "PostalAddress", "addressLocality": "Palma de Mallorca", "addressCountry": "ES"},
-    "sameAs": [
-      "https://github.com/gbrian",
-      "https://www.linkedin.com/in/gustavo-brian-n-s-a5710912/",
-      "https://www.codx-junior.ai/"
-    ],
-    "worksFor": {"@type": "Organization", "name": "codx-junior", "url": "https://www.codx-junior.ai/"}
-  }
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://gustavo-brian.codx-junior.ai/#website",
+      "url": "https://gustavo-brian.codx-junior.ai/",
+      "name": "Gustavo Brian",
+      "description": "Personal site of Gustavo Brian, AI engineer and creator of codx-junior.",
+      "inLanguage": [
+        "en",
+        "es"
+      ]
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://gustavo-brian.codx-junior.ai/llm/#profile-page",
+      "url": "https://gustavo-brian.codx-junior.ai/llm/",
+      "name": "Gustavo Brian — LLM-readable profile",
+      "isPartOf": {
+        "@id": "https://gustavo-brian.codx-junior.ai/#website"
+      },
+      "mainEntity": {
+        "@id": "https://gustavo-brian.codx-junior.ai/#person"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://gustavo-brian.codx-junior.ai/#person",
+      "name": "Gustavo Brian",
+      "url": "https://gustavo-brian.codx-junior.ai/",
+      "image": "https://gustavo-brian.codx-junior.ai/assets/img/gustavo-codx-junior.jpg",
+      "jobTitle": "AI engineer and founder of codx-junior",
+      "description": "Software engineer, founder and hands-on tech lead with 25+ years of experience; creator of codx-junior. Based in Mallorca; open to hybrid work with travel and EU relocation.",
+      "knowsLanguage": [
+        "English",
+        "Spanish",
+        "Catalan"
+      ],
+      "knowsAbout": [
+        "AI engineering",
+        "LLM agents",
+        "retrieval-augmented generation",
+        "human-in-the-loop AI",
+        "full-stack development",
+        "Python",
+        "FastAPI",
+        "Vue",
+        "TypeScript",
+        "Docker",
+        "DataOps",
+        "MLOps",
+        "cloud architecture",
+        "industrial automation"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Palma de Mallorca",
+        "addressCountry": "ES"
+      },
+      "sameAs": [
+        "https://github.com/gbrian",
+        "https://www.linkedin.com/in/gustavo-brian-n-s-a5710912/"
+      ],
+      "worksFor": {
+        "@type": "Organization",
+        "name": "codx-junior",
+        "url": "https://www.codx-junior.ai/"
+      }
+    }
+  ]
 }
   </script>
 </head>

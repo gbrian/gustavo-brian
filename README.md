@@ -66,6 +66,21 @@ Each page has a compact EN/ES switch in the header. The home pages also use a
 real mobile menu below 960px. `hreflang` alternates and the sitemap cover all
 four URLs. The Spanish social image is `assets/img/og-image-es.png`.
 
+## SEO and social metadata
+
+Every page has a unique title and description, a canonical URL, `robots` with
+`max-image-preview:large`, and `hreflang` alternates where a translation exists.
+All pages expose consistent Open Graph and Twitter card metadata, including
+1200×630 preview images with dimensions, type and alt text. The CV titles are
+language-specific — **CV (English)** and **CV (Español)** — so the two versions
+do not compete with identical titles.
+
+The home, CV and LLM pages carry shared `WebSite` / `ProfilePage` / `Person`
+JSON-LD using one stable `#person` identity, with location, languages, skills,
+GitHub/LinkedIn `sameAs` links and the codx-junior organization. `llm/` also
+keeps its no-JavaScript profile. The sitemap `lastmod` dates are updated with
+site changes.
+
 The CV pages contain the full supplied CV and a **Print / Save as PDF** button.
 The button opens the browser print dialog; `@media print` in `styles.css` hides
 the site header, toolbar and footer, and lays the CV out for A4 with clean page
