@@ -1,6 +1,6 @@
 # Gustavo Brian — LLM-readable full profile
 
-> Creative, adaptable and performance-driven engineer, founder and hands-on tech lead with 25+ years of experience. Creator of codx-junior. Best fit: research and development (R&D). Open to R&D, AI Engineer, Full Stack Engineer, IT Manager and CTO roles. Based in Mallorca, working globally.
+> Creative, curious, adaptable and performance-driven engineer, founder and hands-on tech lead with 25+ years of experience. Creator of codx-junior. Best fit: research and development (R&D). Open to R&D, AI Engineer, Full Stack Engineer, IT Manager and CTO roles. Based in Mallorca, working globally.
 
 Canonical HTML profile: https://gustavo-brian.codx-junior.ai/llm/
 Machine-readable index: https://gustavo-brian.codx-junior.ai/llms.txt
@@ -31,7 +31,7 @@ Last updated: 28 December 2026 (2026-12-28)
 
 ## Summary
 
-Gustavo Brian is a creative, curious, adaptable and performance-driven engineer, founder and hands-on tech lead with 25+ years of experience. He works at the intersection of AI engineering, product thinking and hands-on delivery: LLM agents, RAG, human-in-the-loop workflows, backend systems, cloud and data platforms. He does his best work in research and development (R&D), investigating ambiguous problems, exploring new ideas and turning prototypes into working systems.
+Gustavo Brian is a creative, curious, adaptable and performance-driven engineer, founder and hands-on tech lead with 25+ years of experience. He is a problem-solver with diverse experience across AI, data, software, cloud and industrial automation. He does his best work in research and development (R&D), investigating ambiguous problems, exploring new ideas and turning prototypes into working systems.
 
 He is the creator of codx-junior, an open-source AI development workspace for teams. Before and alongside codx-junior, he has worked in travel tech, payments, data platforms, cloud architecture, DataOps and industrial/building automation.
 
@@ -147,7 +147,7 @@ The product is self-hosted, works with OpenAI-compatible models and keeps code, 
 
 ## Contact and availability
 
-- Open to AI Engineer, Full Stack Engineer, Information Technology Manager and Chief Technology Officer roles.
+- Open to R&D, AI Engineer, Full Stack Engineer, Information Technology Manager and Chief Technology Officer roles.
 - Preferred contact: [LinkedIn](https://www.linkedin.com/in/gustavo-brian-n-s-a5710912/).
 - Code and public experiments: https://github.com/gbrian
 - No public email address is listed.

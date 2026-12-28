@@ -111,7 +111,7 @@ When profile facts change, update `llm/index.html`, `llms.txt` and
 The homepages are ordered for a recruiter’s first pass:
 
 1. **Hero** — positioning and the strongest proof of role.
-2. **Profile at a glance** — experience, location, spoken languages, programming languages and the CV.
+2. **Profile at a glance** — experience, location, languages, career footprint, relocation offer and the CV.
 3. **Technology wall** — coding breadth immediately after the profile.
 4. **International** — nine countries, hybrid travel and EU relocation.
 5. **Featured work** — codx-junior and the codx-junior 1.0 architecture.
@@ -303,6 +303,10 @@ workspace and review screens appear in the Selected screens gallery.
   resized to 1280×800 WebP. The architecture site describes both interfaces as
   concept mockups proposed for the 1.0.0 review; the 1.0.0 workspace itself is
   in Sprints 1–2. The home page labels the preview “Coming soon”.
+- Profile-level narrative (hero, Profile at a glance, CV tagline/About, LLM
+  summary) is intentionally human-centred: curiosity, adaptability, creativity,
+  productivity, problem-solving and R&D fit. Technology names stay in the
+  technology wall, skills, projects and work experience.
 - The contact path is LinkedIn; add an email address here when one is meant to
   be public.
 - The requested hostname `gustavo-brian.codx-junor.ai` does not resolve because
