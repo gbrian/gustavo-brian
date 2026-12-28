@@ -1,0 +1,29 @@
+[Unit]
+Description=CJ visit counter for gustavo-brian.codx-junior.ai
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/cj-visits/visits.py
+Restart=always
+RestartSec=2
+Environment=PYTHONUNBUFFERED=1
+Environment=VISITS_HOST=127.0.0.1
+Environment=VISITS_PORT=8099
+Environment=VISITS_STATE=/var/lib/cj-visits/visits.json
+DynamicUser=yes
+StateDirectory=cj-visits
+NoNewPrivileges=yes
+PrivateDevices=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+ReadWritePaths=/var/lib/cj-visits
+RestrictAddressFamilies=AF_INET AF_INET6
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+LockPersonality=yes
+
+[Install]
+WantedBy=multi-user.target

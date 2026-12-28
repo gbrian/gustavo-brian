@@ -9,7 +9,8 @@ his AI alter ego. It also includes a print-ready full CV.
 
 - Hand-written HTML, CSS and a small progressive-enhancement JavaScript file.
 - Self-hosted fonts: Instrument Serif and Manrope (SIL Open Font License).
-- No frameworks, no build step, no external JavaScript or tracking.
+- No frameworks, no build step, no external JavaScript or tracking. The visit
+  counter is a small self-hosted service on the same server.
 - Responsive, keyboard-accessible and reduced-motion aware.
 
 ## Files
@@ -22,7 +23,7 @@ his AI alter ego. It also includes a print-ready full CV.
 ├── es/cv/index.html            # Spanish CV
 ├── assets/css/styles.css       # all styles
 ├── assets/css/llm.css          # styles for the LLM-friendly profile
-├── assets/js/main.js           # header, mobile menu, reveal, CV print, marquee control
+├── assets/js/main.js           # header, mobile menu, reveal, CV print, marquee, share, visits
 ├── assets/fonts/               # self-hosted woff2 files
 ├── assets/img/                 # portrait, mark, social previews
 ├── assets/img/screens/         # project UI screenshots (WebP)
@@ -38,6 +39,7 @@ his AI alter ego. It also includes a print-ready full CV.
 ├── favicon.svg
 ├── robots.txt
 ├── sitemap.xml
+├── ops/visit-counter/          # self-hosted visit counter service (not part of the static site)
 ├── preview/                    # QA screenshots (not deployed)
 └── source/                     # original supplied portrait and sticker sheet (not deployed)
 ```
@@ -144,6 +146,16 @@ background removed with a soft chroma-key edge, then was cut into six
 transparent 560px-wide WebPs. Stickers are decorative, use descriptive alt text
 in each language, lazy-load, and stop bobbing under `prefers-reduced-motion`.
 
+## Social sharing
+
+The **Connect** section on both homepages has a **Share this profile** row with
+LinkedIn, X, WhatsApp, Telegram, Email and Copy link actions. Each network link
+points at the page's own language (`/` or `/es/`). The mobile **Share…** button
+appears only when `navigator.share` is available. Copy link uses the Clipboard
+API with a textarea fallback and briefly changes to “Link copied”. The network
+links are plain anchors; the copy and native-share buttons are revealed by
+JavaScript, so they never look interactive when scripts are off.
+
 ## International
 
 The softly tinted **International** section sits after the technology wall and before
@@ -245,13 +257,41 @@ is not installed on the node):
 
 ```bash
 tar -czf - --exclude=./README.md --exclude=./preview --exclude=./source \
-  --exclude=./applications --exclude=./.git --exclude=./.gitignore . | ssh -i ~/.ssh/cjc-website_ed25519 -p 27229 \
+  --exclude=./applications --exclude=./.git --exclude=./.gitignore \
+  --exclude=./ops . | ssh -i ~/.ssh/cjc-website_ed25519 -p 27229 \
   root@gustavo-brian.codx-junior.ai \
   'find /var/www/html -mindepth 1 -maxdepth 1 -exec rm -rf -- {} + && tar -xzf - -C /var/www/html/ && chown -R root:root /var/www/html && find /var/www/html -type d -exec chmod 755 {} + && find /var/www/html -type f -exec chmod 644 {} +'
 ```
 
 SSH access is through the platform edge using the `cj.io/ssh-port` assigned to
 the server. Keep the private key safe; it is not part of this repository.
+
+## Visit counter
+
+The footers of the home pages and both CVs show a retro six-digit **Visits**
+counter. It is self-hosted and stores no IP addresses or personal data:
+
+- `ops/visit-counter/visits.py` is a standard-library Python HTTP service bound
+  to `127.0.0.1:8099`; its only state is `/var/lib/cj-visits/visits.json`.
+- `GET /api/visits` returns `{"visits": N, "started": "..."}`; `POST` increments
+  the count and returns the same shape.
+- nginx proxies the exact `/api/visits` path to the service using
+  `ops/visit-counter/nginx-cj-visits.conf`.
+- `assets/js/main.js` POSTs once per browser session (tracked in
+  `sessionStorage` under `gb-visit-counted`) and uses GET on later pages in the
+  same session, so one visit is counted per session.
+
+Install or refresh the service on the server as root:
+
+```bash
+tar -czf - -C ops visit-counter | ssh -i ~/.ssh/cjc-website_ed25519 -p 27229 \
+  root@gustavo-brian.codx-junior.ai \
+  'rm -rf /tmp/cj-visits-install && mkdir -p /tmp/cj-visits-install && tar -xzf - -C /tmp/cj-visits-install && bash /tmp/cj-visits-install/visit-counter/install.sh'
+```
+
+The installer writes the systemd unit and nginx snippet, adds the snippet
+include to `/etc/nginx/sites-available/cj-static` once, reloads nginx and prints
+the current count. The static deploy deliberately excludes `ops/`.
 
 ## Latest projects audit
 
